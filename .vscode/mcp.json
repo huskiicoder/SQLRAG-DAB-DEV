@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "SQL MCP Server": {
+      "type": "http",
+      // "url": "https://sqlrag-dab-dev.icyglacier-f72093b0.westus.azurecontainerapps.io/mcp"
+      "url": "https://sqlrag-dab-dev.delightfulplant-26573961.westus.azurecontainerapps.io/mcp"
+    }
+  }
+}
